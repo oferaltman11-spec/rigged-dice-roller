@@ -1,4 +1,4 @@
-# Pipshift – Rigged Dice Roller (slug: `dice`)
+# Die Toss – Rigged Dice Roller (slug: `dice`)
 
 A polished online dice roller (1–6 dice; d4, d6, d8, d10, d12, d20) with CSS-3D d6 cubes, 2.5D polyhedral dice,
 WebAudio rattle, totals, doubles/combos, hold-a-die, roll history and full screen. Fair by default
