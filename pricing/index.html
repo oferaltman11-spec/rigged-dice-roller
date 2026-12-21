@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plans &amp; Pricing – Pipshift Rigged Dice Roller</title>
+<meta name="description" content="Pipshift is free to roll. Loaded Mode, which lets you secretly choose the next dice roll with zero trace, starts at $0.99 for 48 hours.">
+<link rel="canonical" href="https://oferaltman11-spec.github.io/rigged-dice-roller/pricing/">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Plans & Pricing – Pipshift">
+<meta property="og:url" content="https://oferaltman11-spec.github.io/rigged-dice-roller/pricing/">
+<meta property="og:image" content="https://oferaltman11-spec.github.io/rigged-dice-roller/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bone: #f5efe4; --bone-2: #ebe3d4; --ink: #1d1a24; --ink-2: #4a4554; --muted: #6d6676; --tomato: #e2482f; --tomato-d: #c23a23; --tray: #1b1d3a; --gold: #f2b544; --line: rgba(29,26,36,0.12); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Figtree', system-ui, sans-serif; background: var(--bone); color: var(--ink); line-height: 1.5; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--tomato); outline-offset: 2px; border-radius: 6px; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 1rem 4rem; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+  .logo { display: inline-flex; align-items: center; gap: 8px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.3rem; text-decoration: none; letter-spacing: -0.02em; }
+  .logo img { width: 30px; height: 30px; border-radius: 8px; }
+  .back { text-decoration: none; font-weight: 600; font-size: 0.9rem; border: 1.5px solid var(--line); padding: 7px 14px; border-radius: 999px; }
+  .back:hover { border-color: var(--ink-2); }
+  .hero { text-align: center; padding: 3rem 0 2.2rem; }
+  .eyebrow { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--tomato); font-weight: 800; }
+  h1 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(2rem, 5vw, 2.9rem); letter-spacing: -0.03em; margin: 0.4rem 0 0.6rem; }
+  .sub { color: var(--ink-2); max-width: 580px; margin: 0 auto; }
+  .plans { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; align-items: stretch; }
+  .plan { position: relative; background: #fffaf2; border: 1.5px solid var(--line); border-radius: 18px; padding: 1.6rem 1.35rem; display: flex; flex-direction: column; }
+  .plan.intro { overflow: hidden; border-color: rgba(226,72,47,0.55); background: linear-gradient(180deg, #fff0ea, #fffaf2 45%); }
+  .plan.intro h2, .plan.intro .desc { padding-right: 2.6rem; }
+  .ribbon { position: absolute; top: 22px; right: -46px; transform: rotate(45deg); background: var(--tomato); color: #fff; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 52px; box-shadow: 0 3px 10px rgba(0,0,0,0.2); }
+  .plan.featured { background: var(--tray); color: #f5efe4; border-color: var(--tray); box-shadow: 0 18px 40px rgba(27,29,58,0.3); }
+  .plan.featured .desc, .plan.featured .per, .plan.featured .billing, .plan.featured .fine { color: rgba(245,239,228,0.72); }
+  .tag { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--gold); color: var(--ink); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 12px; border-radius: 999px; white-space: nowrap; }
+  .plan h2 { font-size: 1.05rem; font-weight: 700; }
+  .desc { font-size: 0.86rem; color: var(--muted); margin-top: 3px; min-height: 2.6em; }
+  .price { margin: 1.1rem 0 0.15rem; display: flex; align-items: baseline; gap: 6px; }
+  .amt { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 2.6rem; line-height: 1; letter-spacing: -0.03em; }
+  .per { font-size: 0.85rem; color: var(--muted); }
+  .billing { font-size: 0.8rem; color: var(--muted); min-height: 1.3em; }
+  ul { list-style: none; margin: 1.3rem 0 1.5rem; display: grid; gap: 0.55rem; flex: 1; align-content: start; }
+  li { font-size: 0.9rem; padding-left: 1.5rem; position: relative; }
+  li::before { content: "✓"; position: absolute; left: 0; color: var(--tomato); font-weight: 800; }
+  .plan.featured li::before { color: var(--gold); }
+  li.no { color: #9a93a2; } li.no::before { content: "–"; color: #b9b2c0; }
+  .cta { display: block; text-align: center; text-decoration: none; font-weight: 800; padding: 12px 14px; border-radius: 12px; transition: filter .15s; }
+  .cta:hover { filter: brightness(1.07); }
+  .cta.outline { border: 1.5px solid var(--ink); }
+  .cta.hot { background: var(--tomato); color: #fff; box-shadow: 0 4px 0 var(--tomato-d); }
+  .cta.dark { background: var(--ink); color: var(--bone); }
+  .cta.gold { background: var(--gold); color: var(--ink); }
+  .fine { font-size: 0.74rem; color: var(--muted); text-align: center; margin-top: 0.65rem; min-height: 2.5em; line-height: 1.3; }
+  .fine.renew { color: var(--ink-2); }
+  .trust { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.8rem; margin-top: 2rem; font-size: 0.84rem; color: var(--muted); }
+  .trust span::before { content: "• "; color: var(--tomato); }
+  .already { text-align: center; margin-top: 2rem; font-size: 0.92rem; }
+  .already a { color: var(--tomato-d); font-weight: 600; }
+  .faq { max-width: 720px; margin: 3.5rem auto 0; }
+  .faq h3 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.6rem; text-align: center; margin-bottom: 1.2rem; }
+  details { border-top: 1px solid var(--line); padding: 1rem 0; }
+  details:last-child { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--tomato); font-weight: 800; }
+  details[open] summary::after { content: "–"; }
+  details p { color: var(--ink-2); font-size: 0.92rem; margin-top: 0.5rem; }
+  footer { text-align: center; margin-top: 3rem; font-size: 0.8rem; color: var(--muted); }
+  footer a { margin: 0 6px; }
+  #toast { position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, calc(100% + 60px)); visibility: hidden; background: var(--ink); color: var(--bone); padding: 12px 18px; border-radius: 14px; font-size: 0.92rem; z-index: 50; transition: transform .3s; box-shadow: 0 14px 30px rgba(0,0,0,0.3); }
+  #toast.show { transform: translate(-50%, 0); visibility: visible; }
+  @media (max-width: 1080px) { .plans { grid-template-columns: repeat(2, 1fr); max-width: 760px; margin: 0 auto; } }
+  @media (max-width: 640px) { .plans { grid-template-columns: 1fr; max-width: 420px; } .plan.featured { order: -1; margin-top: 8px; } .desc { min-height: 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="../"><img src="../apple-touch-icon.png" alt="" width="30" height="30">Pipshift</a>
+    <a class="back" href="../">← Back to the dice</a>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">Plans &amp; pricing</div>
+    <h1>Choose your plan</h1>
+    <p class="sub">Rolling dice is always free. Loaded Mode lets you set the next roll with no trace on screen, so the dice look completely random to everyone watching.</p>
+  </section>
+
+  <section class="plans">
+    <div class="plan">
+      <h2>Free</h2>
+      <p class="desc">A great dice roller for game night.</p>
+      <div class="price"><span class="amt">$0</span></div>
+      <div class="billing">Free forever</div>
+      <ul>
+        <li>1–6 dice: d4, d6, d8, d10, d12, d20</li>
+        <li>Animation, sound, totals and history</li>
+        <li>Hold dice and full-screen mode</li>
+        <li>Try setting results</li>
+        <li class="no">"Preview" tag stays visible</li>
+        <li class="no">Page says "Rigged Dice Roller"</li>
+      </ul>
+      <a class="cta outline" href="../">Roll for free</a>
+      <p class="fine">No card needed</p>
+    </div>
+
+    <div class="plan intro">
+      <span class="ribbon">Intro offer</span>
+      <h2>Loaded Mode · Try it</h2>
+      <p class="desc">Just need it for tonight? Start for under a dollar.</p>
+      <div class="price"><span class="amt">$0.99</span><span class="per">USD / 48 hours</span></div>
+      <div class="billing">Then $2.99 USD every 2 weeks</div>
+      <ul>
+        <li>Everything in Free</li>
+        <li>Full Loaded Mode for 48 hours</li>
+        <li>No preview tag, no trace on screen</li>
+        <li>Page and tab simply say "Dice Roller"</li>
+      </ul>
+      <a class="cta hot" data-link="intro" href="#">Start for $0.99</a>
+      <p class="fine renew">Renews at $2.99 USD every 2 weeks after 48 hours. Cancel anytime online.</p>
+    </div>
+
+    <div class="plan">
+      <h2>Loaded Mode · 2 weeks</h2>
+      <p class="desc">For a party, a trip or a few weeks of pranks.</p>
+      <div class="price"><span class="amt">$2.99</span><span class="per">USD / 2 weeks</span></div>
+      <div class="billing">Renews every 2 weeks · cancel anytime</div>
+      <ul>
+        <li>Everything in Free</li>
+        <li>Choose any roll, with zero trace</li>
+        <li>Works on phones and computers</li>
+        <li>Unlock on any device with your email</li>
+      </ul>
+      <a class="cta dark" data-link="sub" href="#">Subscribe</a>
+      <p class="fine">Secure checkout by Stripe</p>
+    </div>
+
+    <div class="plan featured">
+      <span class="tag">Best value</span>
+      <h2>Loaded Mode · Lifetime</h2>
+      <p class="desc">Pay once, keep it forever. No subscription.</p>
+      <div class="price"><span class="amt">$9.99</span><span class="per">USD once</span></div>
+      <div class="billing">One-time payment · no renewals</div>
+      <ul>
+        <li>Everything in Free</li>
+        <li>Choose any roll, with zero trace</li>
+        <li>Works on phones and computers</li>
+        <li>Unlock on any device with your email</li>
+        <li>All future updates included</li>
+      </ul>
+      <a class="cta gold" data-link="lifetime" href="#">Get lifetime access</a>
+      <p class="fine">Secure checkout by Stripe</p>
+    </div>
+  </section>
+
+  <div class="trust">
+    <span>Payments handled by Stripe</span>
+    <span>Instant unlock after checkout</span>
+    <span>Receipt sent by email</span>
+    <span>Cancel anytime online</span>
+  </div>
+
+  <p class="already">Already subscribed? <a href="../?unlock=1">Unlock Loaded Mode with your email</a> · <a href="https://billing.stripe.com/p/login/eVqdR9fre1JP4Kv5JY7IY00">Manage or cancel subscription</a></p>
+
+  <section class="faq">
+    <h3>Questions</h3>
+    <details><summary>How do I get access after paying?</summary><p>You're sent straight back to the dice roller and Loaded Mode unlocks automatically. On another phone or computer, tap "Loaded Mode" and enter the email you paid with.</p></details>
+    <details><summary>How does Loaded Mode work?</summary><p>On a computer, type the numbers you want before rolling (for example 6 6) and press Enter. On a phone, hold the total for half a second, then tap the dice tray like a hidden keypad. Switch Loaded Mode on with Shift + S, or by holding the logo on a phone, and the page becomes a plain "Dice Roller" with nothing on screen that gives it away.</p></details>
+    <details><summary>How do I cancel the 2-week plan?</summary><p>Anytime. Go to <a href="https://billing.stripe.com/p/login/eVqdR9fre1JP4Kv5JY7IY00">Manage subscription</a>, enter the email you paid with, and Stripe sends you a secure link where you can cancel or update your card. You keep Loaded Mode until the end of the period you've paid for.</p></details>
+    <details><summary>What's the difference between the plans?</summary><p>They all unlock exactly the same features. "Try it" is $0.99 for your first 48 hours, then becomes the 2-week plan ($2.99 USD every 2 weeks) unless you cancel. The 2-week plan renews until you cancel. Lifetime is a single payment and never charges you again.</p></details>
+    <details><summary>Is my card information safe?</summary><p>Checkout is handled entirely by Stripe. Pipshift never sees or stores your card details.</p></details>
+    <details><summary>Can I use it for gambling, giveaways or bets?</summary><p>No. For pranks and fun between friends. Don't use it to decide real giveaways, raffles, bets or anything people have put money into.</p></details>
+  </section>
+
+  <footer>
+    Questions or trouble unlocking? Email <a href="mailto:riggedwheel@yahoo.com">riggedwheel@yahoo.com</a><br>
+    <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a>
+  </footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+// Keep these in sync with LINKS in ../index.html (filled in by the COO).
+const SITE = 'dice';
+const LINKS = {
+  intro: 'https://buy.stripe.com/cNicN592Q0FLgtd8Wa7IY09',
+  sub: 'https://buy.stripe.com/bJecN51Ao2NT7WH7S67IY08',
+  lifetime: 'https://buy.stripe.com/8x228rgvi0FL2Cn8Wa7IY0a',
+};
+document.querySelectorAll('[data-link]').forEach(a => {
+  const url = LINKS[a.dataset.link];
+  a.href = url;
+  a.addEventListener('click', e => {
+    if (!url || url.indexOf('TODO') === 0) {
+      e.preventDefault();
+      const t = document.getElementById('toast');
+      t.textContent = 'Checkout opens soon. Check back shortly!';
+      t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 4000);
+    }
+  });
+});
+</script>
+</body>
+</html>
