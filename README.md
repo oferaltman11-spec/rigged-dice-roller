@@ -6,9 +6,9 @@ WebAudio rattle, totals, doubles/combos, hold-a-die, roll history and full scree
 
 **Paid secret mode: "Loaded Mode"** (paywall model A, subscription). Static site, no build step, no framework.
 
-Live URL (planned): https://oferaltman11-spec.github.io/rigged-dice-roller/ — all internal links are relative,
+Live URL (planned): https://mosaicstudioshq.com/rigged-dice-roller/ — all internal links are relative,
 so it also works at a domain root later. To move to a custom domain, search-replace
-`https://oferaltman11-spec.github.io/rigged-dice-roller` (canonical, og, JSON-LD, sitemap, robots, privacy/terms canonicals).
+`https://mosaicstudioshq.com/rigged-dice-roller` (canonical, og, JSON-LD, sitemap, robots, privacy/terms canonicals).
 
 ## Config (top of the main `<script>` in index.html)
 ```js
@@ -18,7 +18,7 @@ const LINKS = { intro: 'TODO_STRIPE_INTRO', sub: 'TODO_STRIPE_SUB', lifetime: 'T
 ```
 **The same `LINKS` block also lives in `pricing/index.html`** (that's where the checkout buttons are) — fill in both.
 While a link starts with `TODO`, clicking it shows a "Checkout opens soon" toast.
-Stripe success URL for all three payment links: `https://oferaltman11-spec.github.io/rigged-dice-roller/?session_id={CHECKOUT_SESSION_ID}`.
+Stripe success URL for all three payment links: `https://mosaicstudioshq.com/rigged-dice-roller/?session_id={CHECKOUT_SESSION_ID}`.
 
 ## How Loaded Mode works
 - Free: everything works, including setting results, but a red "Preview: next roll set to…" tag shows, the
