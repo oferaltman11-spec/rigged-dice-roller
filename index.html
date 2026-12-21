@@ -108,30 +108,48 @@
   .badge-preview.show { display: block; }
   .badge-preview a { color: #fff; }
 
-  .die { position: relative; width: var(--die); height: var(--die); perspective: 600px; cursor: pointer; --tx: 0px; --ty: 0px; transform: translate(var(--tx), var(--ty)); }
+  .die { position: relative; width: var(--die); height: var(--die); perspective: 600px; cursor: pointer; --tx: 0px; --ty: 0px; --fx: 0px; transform: translate(var(--tx), var(--ty)); }
+  .die.d6 { transition: transform var(--dur, 1s) cubic-bezier(.3,.1,.3,1); }
   .die .shadow { position: absolute; left: 10%; right: 10%; bottom: -12%; height: 18%; border-radius: 50%; background: rgba(0,0,0,0.35); filter: blur(6px); transition: transform .3s, opacity .3s; }
   .die .hop { width: 100%; height: 100%; transform-style: preserve-3d; }
   .die.rolling .hop { animation: hop var(--dur, 1s) cubic-bezier(.3,.1,.3,1) both; }
   .die.rolling .shadow { animation: shadowhop var(--dur, 1s) cubic-bezier(.3,.1,.3,1) both; }
+  .die.d6.rolling .hop { animation-name: hop6; }
+  .die.d6.rolling .shadow { animation-name: shadowhop6; }
   @keyframes hop { 0% { transform: translate(var(--fx), -70px) scale(1.12); } 35% { transform: translate(calc(var(--fx) * 0.3), 0) scale(1); } 52% { transform: translate(calc(var(--fx) * 0.12), -18px); } 68% { transform: translate(0, 0); } 80% { transform: translate(0, -5px); } 100% { transform: translate(0, 0); } }
   @keyframes shadowhop { 0% { transform: scale(0.6); opacity: 0.3; } 35% { transform: scale(1); opacity: 1; } 52% { transform: scale(0.85); } 68%, 100% { transform: scale(1); opacity: 1; } }
+  /* d6 toss starts from the die's resting spot (no teleport), lifts, lands, settles; the shadow tracks the die sideways */
+  @keyframes hop6 { 0% { transform: translate(0, 0) scale(1); } 14% { transform: translate(calc(var(--fx) * 0.7), -30px) scale(1.08); } 35% { transform: translate(calc(var(--fx) * 0.3), 0) scale(1); } 52% { transform: translate(calc(var(--fx) * 0.12), -14px) scale(1); } 68% { transform: translate(0, 0) scale(1); } 80% { transform: translate(0, -4px) scale(1); } 100% { transform: translate(0, 0) scale(1); } }
+  @keyframes shadowhop6 { 0% { transform: translateX(0) scale(1); opacity: 1; } 14% { transform: translateX(calc(var(--fx) * 0.7)) scale(0.62); opacity: 0.35; } 35% { transform: translateX(calc(var(--fx) * 0.3)) scale(1); opacity: 1; } 52% { transform: translateX(calc(var(--fx) * 0.12)) scale(0.85); opacity: 0.8; } 68%, 100% { transform: translateX(0) scale(1); opacity: 1; } }
   .die.wobble .hop { animation: wob .28s ease; }
   @keyframes wob { 0%,100% { transform: rotate(0); } 30% { transform: rotate(-4deg); } 70% { transform: rotate(3deg); } }
   .die.held::after { content: "HELD"; position: absolute; left: 50%; bottom: -26px; transform: translateX(-50%); font-size: 0.62rem; font-weight: 800; letter-spacing: 0.12em; color: var(--gold); }
-  .die.held .face, .die.held .poly { box-shadow: 0 0 0 3px var(--gold), inset 0 -6px 10px rgba(0,0,0,0.08); }
-  .die.match .face, .die.match .poly { box-shadow: 0 0 0 3px var(--gold), 0 0 22px rgba(242,181,68,0.55), inset 0 -6px 10px rgba(0,0,0,0.08); }
+  .die.held .poly { box-shadow: 0 0 0 3px var(--gold), inset 0 -6px 10px rgba(0,0,0,0.08); }
+  .die.match .poly { box-shadow: 0 0 0 3px var(--gold), 0 0 22px rgba(242,181,68,0.55), inset 0 -6px 10px rgba(0,0,0,0.08); }
+  /* cube faces are drawn at 3x and scaled down (see below), so their px values are 3x */
+  .die.held .face { box-shadow: 0 0 0 9px var(--gold), inset 0 -18px 30px rgba(0,0,0,0.08); }
+  .die.match .face { box-shadow: 0 0 0 9px var(--gold), 0 0 66px rgba(242,181,68,0.55), inset 0 -18px 30px rgba(0,0,0,0.08); }
 
   /* d6 cube */
-  .cube { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform var(--dur, 1s) cubic-bezier(.15,.7,.2,1); }
-  .face { position: absolute; inset: 0; background: linear-gradient(145deg, #fffdf8, var(--ivory) 55%, #ece4d2); border-radius: 13%; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); padding: 15%; box-shadow: inset 0 -6px 10px rgba(0,0,0,0.08), inset 0 0 0 1px rgba(0,0,0,0.05); backface-visibility: hidden; }
-  .face .pip { width: 72%; height: 72%; margin: auto; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #4a4554, var(--ink) 70%); box-shadow: inset 0 2px 2px rgba(0,0,0,0.5); }
+  .cube { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform var(--dur, 1s) cubic-bezier(.22,.6,.25,1); will-change: transform; -webkit-transform-style: preserve-3d; }
+  /* Faces are laid out at 3x size and scaled to 1/3: Chrome rasterises 3D-tumbling layers at 1x, so this keeps pips and edges crisp mid-roll (no pixelation, no sharpness "pop" on landing). */
+  .face { position: absolute; width: calc(var(--die) * 3); height: calc(var(--die) * 3); left: calc(var(--die) * -1); top: calc(var(--die) * -1); background: linear-gradient(145deg, #fffdf8, var(--ivory) 55%, #ece4d2); border-radius: 13%; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); padding: calc(var(--die) * 0.45); box-sizing: border-box; box-shadow: inset 0 -18px 30px rgba(0,0,0,0.08), inset 0 0 0 3px rgba(0,0,0,0.05); backface-visibility: hidden; -webkit-backface-visibility: hidden; outline: 1px solid transparent; }
+  .face .pip { width: 72%; height: 72%; margin: auto; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #4a4554, var(--ink) 70%); box-shadow: inset 0 6px 6px rgba(0,0,0,0.5); }
   .face.v1 .pip { width: 95%; height: 95%; background: radial-gradient(circle at 35% 30%, #ff7a5f, var(--tomato) 70%); }
-  .face.front { transform: translateZ(calc(var(--die) / 2)); }
-  .face.back { transform: rotateY(180deg) translateZ(calc(var(--die) / 2)); }
-  .face.right { transform: rotateY(90deg) translateZ(calc(var(--die) / 2)); }
-  .face.left { transform: rotateY(-90deg) translateZ(calc(var(--die) / 2)); }
-  .face.top { transform: rotateX(90deg) translateZ(calc(var(--die) / 2)); }
-  .face.bottom { transform: rotateX(-90deg) translateZ(calc(var(--die) / 2)); }
+  .face.front { transform: translateZ(calc(var(--die) / 2)) scale(0.33334); }
+  .face.back { transform: rotateY(180deg) translateZ(calc(var(--die) / 2)) scale(0.33334); }
+  .face.right { transform: rotateY(90deg) translateZ(calc(var(--die) / 2)) scale(0.33334); }
+  .face.left { transform: rotateY(-90deg) translateZ(calc(var(--die) / 2)) scale(0.33334); }
+  .face.top { transform: rotateX(90deg) translateZ(calc(var(--die) / 2)) scale(0.33334); }
+  .face.bottom { transform: rotateX(-90deg) translateZ(calc(var(--die) / 2)) scale(0.33334); }
+  /* solid inner core, inset 5%: fills the holes the rounded face corners leave at each cube corner and the hairline seams along the edges, so the tray never shows through mid-tumble */
+  .core { position: absolute; inset: 5%; background: #e6dcc7; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+  .core.c1 { transform: translateZ(calc(var(--die) * 0.45)); }
+  .core.c2 { transform: rotateY(180deg) translateZ(calc(var(--die) * 0.45)); }
+  .core.c3 { transform: rotateY(90deg) translateZ(calc(var(--die) * 0.45)); }
+  .core.c4 { transform: rotateY(-90deg) translateZ(calc(var(--die) * 0.45)); }
+  .core.c5 { transform: rotateX(90deg) translateZ(calc(var(--die) * 0.45)); }
+  .core.c6 { transform: rotateX(-90deg) translateZ(calc(var(--die) * 0.45)); }
 
   /* polyhedral (2.5D) */
   .poly-wrap { width: 100%; height: 100%; transition: transform var(--dur, 1s) cubic-bezier(.15,.7,.2,1); transform-style: preserve-3d; }
@@ -232,6 +250,7 @@
 
   @media (prefers-reduced-motion: reduce) {
     .die.rolling .hop, .die.rolling .shadow, .die.wobble .hop { animation: none !important; }
+    .die.d6 { transition: none !important; }
     .cube, .poly-wrap { transition-duration: .2s !important; }
     #toast { transition: none; }
   }
@@ -519,10 +538,11 @@ function buildTray() {
     const v = (prev && prev.sides === sides) ? prev.value : (sides === 6 ? [5, 2, 6, 3, 1, 4][i] : Math.min(sides, [sides, Math.ceil(sides / 2), 1, sides - 1, 3, 2][i] || 1));
     const d = { value: v, held: !!(prev && prev.sides === sides && prev.held), sides, rx: 0, ry: 0, rz: 0, spin: 0 };
     const el = document.createElement('div');
-    el.className = 'die' + (d.held ? ' held' : '');
+    el.className = 'die' + (sides === 6 ? ' d6' : '') + (d.held ? ' held' : '');
     el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0');
     if (sides === 6) {
       el.innerHTML = '<div class="shadow"></div><div class="hop"><div class="cube">' +
+        '<div class="core c1"></div><div class="core c2"></div><div class="core c3"></div><div class="core c4"></div><div class="core c5"></div><div class="core c6"></div>' +
         Object.entries(FACE_ORDER).map(([pos, fv]) => `<div class="face ${pos} v${fv}">${faceHTML(fv)}</div>`).join('') + '</div></div>';
       const [rx, ry] = TARGET[v]; d.rx = rx; d.ry = ry; d.rz = (randFloat() - 0.5) * 16;
     } else {
@@ -630,7 +650,7 @@ function roll() {
     maxDur = Math.max(maxDur, myDur);
     d.value = v;
     d.el.style.setProperty('--dur', myDur + 'ms');
-    d.el.style.setProperty('--fx', ((randFloat() - 0.5) * 120).toFixed(0) + 'px');
+    d.el.style.setProperty('--fx', ((randFloat() - 0.5) * (d.sides === 6 ? 44 : 120)).toFixed(0) + 'px');
     if (!reduceMotion) {
       d.el.style.setProperty('--tx', ((randFloat() - 0.5) * 16).toFixed(0) + 'px');
       d.el.style.setProperty('--ty', ((randFloat() - 0.5) * 14).toFixed(0) + 'px');
