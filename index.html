@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Rigged Dice Roller – Free Online Dice Roller (d6, d20 &amp; more) | Die Toss</title>
-<meta name="description" content="Free online dice roller with a secret rigged mode. Roll 1–6 virtual dice (d4, d6, d8, d10, d12, d20) with real 3D-style animation, or quietly choose the next roll for a prank. Fair by default.">
+<title>Rigged Dice Roller – Free Online Dice d4–d20 | Die Toss</title>
+<meta name="description" content="Free rigged dice roller: roll 1–6 dice from d4 to d20 with 3D animation, or quietly choose the next roll for a prank. Fair by default, no sign-up.">
 <meta name="keywords" content="rigged dice, rigged dice roller, dice roller, roll dice online, virtual dice, loaded dice online, online dice, d20 roller">
 <meta name="theme-color" content="#1b1d3a">
 <link rel="canonical" href="https://mosaicstudioshq.com/rigged-dice-roller/">
@@ -22,29 +22,132 @@
 <meta name="twitter:image" content="https://mosaicstudioshq.com/rigged-dice-roller/og.png">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    { "@type": "WebSite", "name": "Die Toss", "alternateName": "Die Toss Rigged Dice Roller", "url": "https://mosaicstudioshq.com/rigged-dice-roller/" },
-    { "@type": "WebApplication", "name": "Rigged Dice Roller", "alternateName": ["Die Toss Dice Roller", "Online Dice Roller"],
-      "url": "https://mosaicstudioshq.com/rigged-dice-roller/",
-      "applicationCategory": "GameApplication", "operatingSystem": "Any (runs in your web browser)",
-      "description": "An online dice roller for 1 to 6 dice (d4, d6, d8, d10, d12, d20) with animation, sound, totals and history. Loaded Mode lets you secretly set the next roll for pranks.",
-      "offers": [
-        { "@type": "Offer", "name": "Dice roller", "price": "0", "priceCurrency": "USD" },
-        { "@type": "Offer", "name": "Loaded Mode 48-hour intro", "price": "0.99", "priceCurrency": "USD" },
-        { "@type": "Offer", "name": "Loaded Mode (2 weeks)", "price": "2.99", "priceCurrency": "USD" },
-        { "@type": "Offer", "name": "Loaded Mode Lifetime", "price": "9.99", "priceCurrency": "USD" }
-      ] },
-    { "@type": "FAQPage", "mainEntity": [
-      { "@type": "Question", "name": "Is this dice roller fair?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, by default every die is fair. Results come from your browser's cryptographic random number generator (crypto.getRandomValues), with no bias toward any number. A result is only chosen if you deliberately set one with Loaded Mode." } },
-      { "@type": "Question", "name": "How do I rig the next roll?", "acceptedAnswer": { "@type": "Answer", "text": "On a computer, type the numbers you want (for example 6 6) and press Enter or click Roll. On a phone, press and hold the total for about half a second, then tap the dice tray like a hidden keypad (top row 1 2 3, middle 4 5 6, bottom 7 8 9) and roll." } },
-      { "@type": "Question", "name": "Can people tell the dice are rigged?", "acceptedAnswer": { "@type": "Answer", "text": "With Loaded Mode unlocked and switched on, nothing on screen changes: no badge, no counter, and the page and tab are simply titled Dice Roller. The dice tumble and land like any other roll." } },
-      { "@type": "Question", "name": "Is the dice roller free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Rolling up to six dice of any type, sound, history and full screen are free. You can even try setting results for free, but a small preview tag stays visible. Loaded Mode, which makes it invisible, is $0.99 for 48 hours then $2.99 every 2 weeks, $2.99 every 2 weeks, or $9.99 once for lifetime access." } },
-      { "@type": "Question", "name": "Which dice can I roll?", "acceptedAnswer": { "@type": "Answer", "text": "From one to six dice at a time, as d4, d6, d8, d10, d12 or d20. That covers board games like Monopoly, Yahtzee and Catan plus tabletop RPGs such as Dungeons and Dragons." } },
-      { "@type": "Question", "name": "Can I use it for gambling, giveaways or bets?", "acceptedAnswer": { "@type": "Answer", "text": "No. For pranks and fun between friends. Don't use it to decide real giveaways, raffles, bets or anything people have put money into." } },
-      { "@type": "Question", "name": "Does it work on my phone?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It runs in any modern browser on iPhone, Android, tablets and computers, with nothing to install. Use full screen for game night on a tablet or TV." } }
-    ] }
-  ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Rigged Dice Roller",
+   "alternateName": [
+    "Die Toss Dice Roller",
+    "Online Dice Roller"
+   ],
+   "url": "https://mosaicstudioshq.com/rigged-dice-roller/",
+   "applicationCategory": "GameApplication",
+   "operatingSystem": "Any (runs in your web browser)",
+   "description": "An online dice roller for 1 to 6 dice (d4, d6, d8, d10, d12, d20) with animation, sound, totals and history. Loaded Mode lets you secretly set the next roll for pranks.",
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Dice roller",
+     "price": "0",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Loaded Mode 48-hour intro",
+     "price": "0.99",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Loaded Mode (2 weeks)",
+     "price": "2.99",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Loaded Mode Lifetime",
+     "price": "9.99",
+     "priceCurrency": "USD"
+    }
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://mosaicstudioshq.com/#org",
+    "name": "Mosaic Studios",
+    "url": "https://mosaicstudioshq.com/",
+    "logo": "https://mosaicstudioshq.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is this dice roller fair?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, by default every die is fair. Results come from your browser's cryptographic random number generator (crypto.getRandomValues), with no bias toward any number. A result is only chosen if you deliberately set one with Loaded Mode."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I rig the next roll?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On a computer, type the numbers you want (for example 6 6) and press Enter or click Roll. On a phone, press and hold the total for about half a second, then tap the dice tray like a hidden keypad (top row 1 2 3, middle 4 5 6, bottom 7 8 9) and roll."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can people tell the dice are rigged?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With Loaded Mode unlocked and switched on, nothing on screen changes: no badge, no counter, and the page and tab are simply titled \"Dice Roller\". The dice tumble and land like any other roll."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the dice roller free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Rolling up to six dice of any type, sound, history and full screen are free. You can even try setting results for free, but a small preview tag stays visible. Loaded Mode, which makes it invisible, is $0.99 for 48 hours then $2.99 every 2 weeks, $2.99 every 2 weeks, or $9.99 once for lifetime access. See plans."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which dice can I roll?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From one to six dice at a time, as d4, d6, d8, d10, d12 or d20. That covers board games like Monopoly, Yahtzee and Catan plus tabletop RPGs such as Dungeons & Dragons."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use it for gambling, giveaways or bets?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. For pranks and fun between friends. Don't use it to decide real giveaways, raffles, bets or anything people have put money into."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work on my phone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It runs in any modern browser on iPhone, Android, tablets and computers, with nothing to install. Use full screen for game night on a tablet or TV."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Mosaic Studios",
+     "item": "https://mosaicstudioshq.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Rigged Dice Roller",
+     "item": "https://mosaicstudioshq.com/rigged-dice-roller/"
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -164,7 +267,7 @@
   .total .num { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 2.6rem; line-height: 1; letter-spacing: -0.03em; }
   .total .bd { font-size: 0.85rem; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .combo { display: inline-block; margin-left: 6px; background: var(--gold); color: var(--ink); font-size: 0.72rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; vertical-align: middle; letter-spacing: 0.02em; }
-  .roll-btn { flex: none; background: var(--tomato); color: #fff; border: none; border-radius: 16px; padding: 16px 30px; font-weight: 800; font-size: 1.15rem; cursor: pointer; box-shadow: 0 6px 0 var(--tomato-d), 0 12px 24px rgba(226,72,47,0.3); transition: transform .08s, box-shadow .08s; font-family: 'Bricolage Grotesque', sans-serif; letter-spacing: -0.01em; }
+  .roll-btn { flex: none; background: #cf3f27; color: #fff; border: none; border-radius: 16px; padding: 16px 30px; font-weight: 800; font-size: 1.15rem; cursor: pointer; box-shadow: 0 6px 0 var(--tomato-d), 0 12px 24px rgba(226,72,47,0.3); transition: transform .08s, box-shadow .08s; font-family: 'Bricolage Grotesque', sans-serif; letter-spacing: -0.01em; }
   .roll-btn:hover { filter: brightness(1.05); }
   .roll-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--tomato-d), 0 6px 14px rgba(226,72,47,0.3); }
   .roll-btn:disabled { filter: saturate(0.6); }
@@ -172,8 +275,8 @@
 
   /* side panel */
   .panel { background: #fffaf2; border: 1.5px solid var(--line); border-radius: 18px; padding: 14px; }
-  .panel h2 { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 800; display: flex; justify-content: space-between; align-items: center; }
-  .panel h2 button { background: none; border: none; font-size: 0.75rem; color: var(--muted); cursor: pointer; text-transform: none; letter-spacing: 0; text-decoration: underline; font-weight: 600; }
+  .panel h2, .panel-title { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 800; display: flex; justify-content: space-between; align-items: center; }
+  .panel h2 button, .panel-title button { background: none; border: none; font-size: 0.75rem; color: var(--muted); cursor: pointer; text-transform: none; letter-spacing: 0; text-decoration: underline; font-weight: 600; }
   #history { list-style: none; margin-top: 10px; display: grid; gap: 6px; max-height: 360px; overflow-y: auto; }
   #history li { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 7px 10px; font-size: 0.88rem; }
   #history li .vals { color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -239,6 +342,7 @@
   /* content */
   .seo { max-width: 760px; margin: 3rem auto 0; color: var(--ink-2); font-size: 0.98rem; }
   .seo h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; color: var(--ink); font-size: 1.6rem; letter-spacing: -0.02em; margin-bottom: 0.6rem; }
+  .seo h2:not(:first-child) { margin-top: 2.4rem; }
   .seo h3 { font-family: 'Bricolage Grotesque', sans-serif; color: var(--ink); font-size: 1.2rem; margin: 1.8rem 0 0.5rem; }
   .seo p, .seo li { margin-bottom: 0.6rem; }
   .seo ol, .seo ul { padding-left: 1.3rem; }
@@ -254,6 +358,17 @@
     .cube, .poly-wrap { transition-duration: .2s !important; }
     #toast { transition: none; }
   }
+
+/* Mosaic Studios cross-site footer */
+.more-tools{margin:40px 0 0;padding:18px 0 6px;border-top:1px solid rgba(127,127,127,.28);font-size:.86rem;line-height:1.45;text-align:left}
+.more-tools .mt-h{margin:0 0 6px;font-weight:700;font-size:.9rem}
+.more-tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 16px}
+.more-tools li{margin:0;padding:0;list-style:none}
+.more-tools li::before{content:none}
+.more-tools a{display:inline-block;padding:5px 0;min-height:24px;color:inherit;text-decoration:underline;text-underline-offset:2px}
+.more-tools + footer,.more-tools + .foot{margin-top:18px}
+.more-tools{max-width:760px;margin-left:auto;margin-right:auto}
+body.stealth .more-tools{display:none !important}
 </style>
 </head>
 <body>
@@ -268,6 +383,7 @@
       <button class="icon-btn" id="fsBtn" type="button" aria-label="Full screen" title="Full screen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
     </div>
   </header>
+<main>
 
   <div class="intro">
     <h1 id="h1">Rigged Dice Roller</h1>
@@ -301,7 +417,7 @@
     </section>
 
     <aside class="panel" aria-label="Roll history">
-      <h2>Roll history <button type="button" id="clearHist">Clear</button></h2>
+      <div class="panel-title">Roll history <button type="button" id="clearHist">Clear</button></div>
       <div class="stats">
         <div><b id="stRolls">0</b><span>Rolls</span></div>
         <div><b id="stAvg">–</b><span>Avg total</span></div>
@@ -333,12 +449,17 @@
     <ul>
       <li>Roll "doubles" three times in a row and watch your friend's face.</li>
       <li>Let the birthday person roll a natural 20 at exactly the right moment in your D&amp;D session.</li>
-      <li>Decide who does the dishes, then reveal that the dice "chose" your sibling. Again.</li>
+      <li>Decide who does the dishes, then reveal that the dice "chose" your sibling. Again. (For a simple yes/no, a <a href="https://mosaicstudioshq.com/rigged-coin-flip/">rigged coin flip</a> works the same way.)</li>
       <li>Run a classroom demo of probability, then show how easy it is to fake a "random" result.</li>
     </ul>
     <p class="fun">For pranks and fun between friends. Don't use it to decide real giveaways, raffles, bets or anything people have put money into.</p>
 
-    <h3>Frequently asked questions</h3>
+    <h2 id="dm">For DMs: fudging a d20</h2>
+    <p>"Fudging" is when a Dungeon Master quietly changes a roll, usually behind the DM screen, to save a character from a cheap death or to give a big moment a fitting ending. Tables disagree about it. Some groups want every roll in the open, and others are happy for the DM to bend the dice in favour of a good story.</p>
+    <p>If your group is fine with it, Die Toss can help when you roll on a shared screen or over a video call. Pick d20 and one die, and every roll is fair by default. When the moment matters, type the number you want, such as <em>20</em>, before you press Enter, and the die tumbles and lands on it like any other roll. Typing <em>1</em> sets up a dramatic fumble. You can also set a total with <em>t</em>, for example <em>t17</em> across several dice.</p>
+    <p>A few tips from tables that fudge: do it rarely, use it to help the story rather than to punish a player, and talk about it in your session zero so nobody feels cheated later. For a birthday or a player's last session, setting up a natural 20 can make a great memory. For a quick tie-breaker between two players, the <a href="https://wheelrigger.com/">rigged wheel spinner</a> works for longer lists of names.</p>
+
+    <h2 id="faq">Frequently asked questions</h2>
     <details><summary>Is this dice roller fair?</summary><p>Yes, by default every die is fair. Results come from your browser's cryptographic random number generator (<code>crypto.getRandomValues</code>), with no bias toward any number. A result is only chosen if you deliberately set one with Loaded Mode.</p></details>
     <details><summary>How do I rig the next roll?</summary><p>On a computer, type the numbers you want (for example 6 6) and press Enter or click Roll. On a phone, press and hold the total for about half a second, then tap the dice tray like a hidden keypad (top row 1 2 3, middle 4 5 6, bottom 7 8 9) and roll.</p></details>
     <details><summary>Can people tell the dice are rigged?</summary><p>With Loaded Mode unlocked and switched on, nothing on screen changes: no badge, no counter, and the page and tab are simply titled "Dice Roller". The dice tumble and land like any other roll.</p></details>
@@ -348,7 +469,9 @@
     <details><summary>Does it work on my phone?</summary><p>Yes. It runs in any modern browser on iPhone, Android, tablets and computers, with nothing to install. Use full screen for game night on a tablet or TV.</p></details>
   </section>
 
-  <footer class="site">
+  </main>
+<nav class="more-tools" aria-label="More free tools from Mosaic Studios"><p class="mt-h">More free tools from Mosaic Studios</p><ul><li><a href="https://wheelrigger.com/">Rigged wheel spinner</a></li><li><a href="https://mosaicstudioshq.com/rigged-coin-flip/">Rigged coin flip</a></li><li><a href="https://mosaicstudioshq.com/duck-race/">Online duck race</a></li><li><a href="https://mosaicstudioshq.com/fantasy-punishment-wheel/">Fantasy football punishment wheel</a></li><li><a href="https://mosaicstudioshq.com/lie-detector-prank/">Lie detector test prank</a></li><li><a href="https://mosaicstudioshq.com/scratch-off-reveal/">Scratch off reveal cards</a></li><li><a href="https://mosaicstudioshq.com/open-when-letters/">Open when letters</a></li><li><a href="https://mosaicstudioshq.com/personalized-crossword/">Personalized crossword puzzle</a></li><li><a href="https://mosaicstudioshq.com/digital-advent-calendar/">Digital advent calendar</a></li><li><a href="https://mosaicstudioshq.com/">All Mosaic Studios tools</a></li></ul></nav>
+<footer class="site">
     <a href="pricing/">Plans</a><a href="./?unlock=1">Already subscribed?</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="mailto:mosaicstudiosinfo@yahoo.com">mosaicstudiosinfo@yahoo.com</a>
   </footer>
 </div>

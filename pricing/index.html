@@ -78,6 +78,15 @@
   #toast.show { transform: translate(-50%, 0); visibility: visible; }
   @media (max-width: 1080px) { .plans { grid-template-columns: repeat(2, 1fr); max-width: 760px; margin: 0 auto; } }
   @media (max-width: 640px) { .plans { grid-template-columns: 1fr; max-width: 420px; } .plan.featured { order: -1; margin-top: 8px; } .desc { min-height: 0; } }
+
+/* Mosaic Studios cross-site footer */
+.more-tools{margin:40px 0 0;padding:18px 0 6px;border-top:1px solid rgba(127,127,127,.28);font-size:.86rem;line-height:1.45;text-align:left}
+.more-tools .mt-h{margin:0 0 6px;font-weight:700;font-size:.9rem}
+.more-tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 16px}
+.more-tools li{margin:0;padding:0;list-style:none}
+.more-tools li::before{content:none}
+.more-tools a{display:inline-block;padding:5px 0;min-height:24px;color:inherit;text-decoration:underline;text-underline-offset:2px}
+.more-tools + footer,.more-tools + .foot{margin-top:18px}
 </style>
 </head>
 <body>
@@ -86,6 +95,7 @@
     <a class="logo" href="../"><img src="../apple-touch-icon.png" alt="" width="30" height="30">Die Toss</a>
     <a class="back" href="../">← Back to the dice</a>
   </header>
+<main>
 
   <section class="hero">
     <div class="eyebrow">Plans &amp; pricing</div>
@@ -179,7 +189,9 @@
     <details><summary>Can I use it for gambling, giveaways or bets?</summary><p>No. For pranks and fun between friends. Don't use it to decide real giveaways, raffles, bets or anything people have put money into.</p></details>
   </section>
 
-  <footer>
+  </main>
+<nav class="more-tools" aria-label="More free tools from Mosaic Studios"><p class="mt-h">More free tools from Mosaic Studios</p><ul><li><a href="https://wheelrigger.com/">Rigged wheel spinner</a></li><li><a href="https://mosaicstudioshq.com/rigged-coin-flip/">Rigged coin flip</a></li><li><a href="https://mosaicstudioshq.com/duck-race/">Online duck race</a></li><li><a href="https://mosaicstudioshq.com/fantasy-punishment-wheel/">Fantasy football punishment wheel</a></li><li><a href="https://mosaicstudioshq.com/lie-detector-prank/">Lie detector test prank</a></li><li><a href="https://mosaicstudioshq.com/scratch-off-reveal/">Scratch off reveal cards</a></li><li><a href="https://mosaicstudioshq.com/open-when-letters/">Open when letters</a></li><li><a href="https://mosaicstudioshq.com/personalized-crossword/">Personalized crossword puzzle</a></li><li><a href="https://mosaicstudioshq.com/digital-advent-calendar/">Digital advent calendar</a></li><li><a href="https://mosaicstudioshq.com/">All Mosaic Studios tools</a></li></ul></nav>
+<footer>
     Questions or trouble unlocking? Email <a href="mailto:mosaicstudiosinfo@yahoo.com">mosaicstudiosinfo@yahoo.com</a><br>
     <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a>
   </footer>
