@@ -51,13 +51,13 @@
     {
      "@type": "Offer",
      "name": "Loaded Mode (2 weeks)",
-     "price": "2.99",
+     "price": "4.99",
      "priceCurrency": "USD"
     },
     {
      "@type": "Offer",
      "name": "Loaded Mode Lifetime",
-     "price": "9.99",
+     "price": "24.99",
      "priceCurrency": "USD"
     }
    ],
@@ -101,7 +101,7 @@
      "name": "Is the dice roller free?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Rolling up to six dice of any type, sound, history and full screen are free. You can even try setting results for free, but a small preview tag stays visible. Loaded Mode, which makes it invisible, is $0.99 for 48 hours then $2.99 every 2 weeks, $2.99 every 2 weeks, or $9.99 once for lifetime access. See plans."
+      "text": "Yes. Rolling up to six dice of any type, sound, history and full screen are free. You can even try setting results for free, but a small preview tag stays visible. Loaded Mode, which makes it invisible, is $0.99 for 48 hours then $4.99 every 2 weeks, $4.99 every 2 weeks, or $24.99 once for lifetime access. See plans."
      }
     },
     {
@@ -463,7 +463,7 @@ body.stealth .more-tools{display:none !important}
     <details><summary>Is this dice roller fair?</summary><p>Yes, by default every die is fair. Results come from your browser's cryptographic random number generator (<code>crypto.getRandomValues</code>), with no bias toward any number. A result is only chosen if you deliberately set one with Loaded Mode.</p></details>
     <details><summary>How do I rig the next roll?</summary><p>On a computer, type the numbers you want (for example 6 6) and press Enter or click Roll. On a phone, press and hold the total for about half a second, then tap the dice tray like a hidden keypad (top row 1 2 3, middle 4 5 6, bottom 7 8 9) and roll.</p></details>
     <details><summary>Can people tell the dice are rigged?</summary><p>With Loaded Mode unlocked and switched on, nothing on screen changes: no badge, no counter, and the page and tab are simply titled "Dice Roller". The dice tumble and land like any other roll.</p></details>
-    <details><summary>Is the dice roller free?</summary><p>Yes. Rolling up to six dice of any type, sound, history and full screen are free. You can even try setting results for free, but a small preview tag stays visible. Loaded Mode, which makes it invisible, is $0.99 for 48 hours then $2.99 every 2 weeks, $2.99 every 2 weeks, or $9.99 once for lifetime access. <a href="pricing/">See plans</a>.</p></details>
+    <details><summary>Is the dice roller free?</summary><p>Yes. Rolling up to six dice of any type, sound, history and full screen are free. You can even try setting results for free, but a small preview tag stays visible. Loaded Mode, which makes it invisible, is $0.99 for 48 hours then $4.99 every 2 weeks, $4.99 every 2 weeks, or $24.99 once for lifetime access. <a href="pricing/">See plans</a>.</p></details>
     <details><summary>Which dice can I roll?</summary><p>From one to six dice at a time, as d4, d6, d8, d10, d12 or d20. That covers board games like Monopoly, Yahtzee and Catan plus tabletop RPGs such as Dungeons &amp; Dragons.</p></details>
     <details><summary>Can I use it for gambling, giveaways or bets?</summary><p>No. For pranks and fun between friends. Don't use it to decide real giveaways, raffles, bets or anything people have put money into.</p></details>
     <details><summary>Does it work on my phone?</summary><p>Yes. It runs in any modern browser on iPhone, Android, tablets and computers, with nothing to install. Use full screen for game night on a tablet or TV.</p></details>
@@ -520,9 +520,9 @@ body.stealth .more-tools{display:none !important}
 const SITE = 'dice';
 const API = 'https://wheel-access.riggewheel.workers.dev';
 const LINKS = {
-  intro: 'https://buy.stripe.com/cNicN592Q0FLgtd8Wa7IY09',        // $0.99 / 48h then $2.99 every 2 weeks
-  sub: 'https://buy.stripe.com/bJecN51Ao2NT7WH7S67IY08',            // $2.99 every 2 weeks
-  lifetime: 'https://buy.stripe.com/8x228rgvi0FL2Cn8Wa7IY0a',  // $9.99 one-time
+  intro: 'https://buy.stripe.com/aFa5kD2EsgEJ6SD3BQ7IY0u',        // $0.99 / 48h then $4.99 every 2 weeks
+  sub: 'https://buy.stripe.com/8x2eVd2Es88del5egu7IY0s',            // $4.99 every 2 weeks
+  lifetime: 'https://buy.stripe.com/4gMeVd4MA9ch3Gr5JY7IY0t',  // $24.99 one-time
 };
 const MANAGE_URL = 'https://billing.stripe.com/p/login/eVqdR9fre1JP4Kv5JY7IY00';
 
